@@ -6,6 +6,8 @@ import { loadConfig, type Config } from './config.js'
 import { createCatalog, type Catalog } from './catalog.js'
 import { HttpError } from './errors.js'
 
+/** Vercel preview deployments of the VELORA site (velora-*.vercel.app) may call the API too, so a branch can be tested before it is merged. */
+const PREVIEW = /^https:\/\/velora[a-z0-9-]*\.vercel\.app$/
 const region = (v: unknown) => (typeof v === 'string' && /^[A-Za-z]{2}$/.test(v) ? v.toUpperCase() : 'US')
 const int = (v: unknown, d: number, lo: number, hi: number) => { const n = Math.floor(Number(v)); return Number.isFinite(n) ? Math.min(hi, Math.max(lo, n)) : d }
 const text = (v: unknown, name: string, min = 1, max = 120) => { const s = typeof v === 'string' ? v.trim() : ''; if (s.length < min) throw new HttpError(400, 'bad-request', `${name} is required`); return s.slice(0, max) }
@@ -21,7 +23,7 @@ export async function buildApp(cfg: Config = loadConfig(), catalog: Catalog = cr
     logger: { level: cfg.logLevel, redact: ['req.headers.authorization', 'req.headers.cookie'], serializers: { req: (r: any) => ({ method: r.method, url: String(r.url).split('?')[0] }) } },
   }) as unknown as FastifyInstance
   await app.register(cors, {
-    origin: (origin, cb) => cb(null, !origin || cfg.origins.includes(origin)), methods: ['GET', 'OPTIONS'], maxAge: 86400,
+    origin: (origin, cb) => cb(null, !origin || cfg.origins.includes(origin) || PREVIEW.test(origin)), methods: ['GET', 'OPTIONS'], maxAge: 86400,
     exposedHeaders: ['x-ratelimit-remaining', 'retry-after'],
   })
   await app.register(rateLimit, { max: cfg.rateLimit, timeWindow: '1 minute', allowList: [], errorResponseBuilder: (_r, c) => ({ statusCode: 429, error: { code: 'rate-limited', message: `Too many requests, retry in ${Math.ceil(c.ttl / 1000)}s` } }) })

@@ -58,6 +58,8 @@ describe('http api', () => {
     const prov = await app.inject('/v1/providers'); expect(prov.body).not.toContain('SECRETKEY')
     const ok = await app.inject({ url: '/health', headers: { origin: 'http://localhost:5300' } }); expect(ok.headers['access-control-allow-origin']).toBe('http://localhost:5300')
     const bad = await app.inject({ url: '/health', headers: { origin: 'https://evil.example' } }); expect(bad.headers['access-control-allow-origin']).toBeUndefined()
+    const prev = await app.inject({ url: '/health', headers: { origin: 'https://velora-web-git-play-team.vercel.app' } }); expect(prev.headers['access-control-allow-origin']).toBe('https://velora-web-git-play-team.vercel.app')
+    const fake = await app.inject({ url: '/health', headers: { origin: 'https://notvelora.vercel.app' } }); expect(fake.headers['access-control-allow-origin']).toBeUndefined()
     await app.close()
   })
   it('rate-limits', async () => {

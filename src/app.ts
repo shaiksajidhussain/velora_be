@@ -1,3 +1,4 @@
+import type { IncomingMessage, ServerResponse } from 'node:http'
 import Fastify, { type FastifyInstance } from 'fastify'
 import cors from '@fastify/cors'
 import rateLimit from '@fastify/rate-limit'
@@ -14,6 +15,8 @@ const cc = (r: Rep, seconds: number) => r.header('cache-control', `public, max-a
 
 export async function buildApp(cfg: Config = loadConfig(), catalog: Catalog = createCatalog(cfg)): Promise<FastifyInstance> {
   const app = Fastify({
+    // Behind Vercel's proxy the client address is in x-forwarded-for; without this every visitor would share one rate-limit bucket.
+    trustProxy: !!process.env.VERCEL,
     // Query strings can carry search text; log the path only.
     logger: { level: cfg.logLevel, redact: ['req.headers.authorization', 'req.headers.cookie'], serializers: { req: (r: any) => ({ method: r.method, url: String(r.url).split('?')[0] }) } },
   }) as unknown as FastifyInstance
@@ -68,4 +71,14 @@ export async function buildApp(cfg: Config = loadConfig(), catalog: Catalog = cr
     if (!t) throw new HttpError(404, 'no-match', 'no other version of this exact song was found'); cc(reply, 600); return { track: t }
   })
   return app
+}
+
+let shared: Promise<FastifyInstance> | undefined
+/**
+ * Vercel entry point (it looks for src/app.ts and needs a default export that is a function or a server).
+ * The app is built once per warm instance and every request is handed to Fastify's own server. Local runs use src/index.ts instead.
+ */
+export default async function handler(req: IncomingMessage, res: ServerResponse): Promise<void> {
+  const app = await (shared ??= buildApp().then(async (a) => { await a.ready(); return a }).catch((e) => { shared = undefined; throw e }))
+  app.server.emit('request', req, res)
 }

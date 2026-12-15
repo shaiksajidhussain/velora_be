@@ -47,6 +47,15 @@ describe('youtube provider (official API, mocked HTTP)', () => {
     expect(await p.playback!.resolve('ok', { region: 'US' })).toMatchObject({ kind: 'embed', videoId: 'ok' })
     await expect(p.playback!.resolve('no', { region: 'US' })).rejects.toMatchObject({ status: 404 })
   })
+  it('returns several exact recovery candidates but rejects covers and remixes', async () => {
+    const row = (id: string, title: string) => video(id, { snippet: { title, channelTitle: 'Artist - Topic', thumbnails: { high: { url: 'x' } } } })
+    vi.stubGlobal('fetch', vi.fn(async (u: URL) => String(u).includes('/search')
+      ? json({ items: ['original001', 'remixed0001', 'covered0001', 'second00001'].map((videoId) => ({ id: { videoId } })) })
+      : json({ items: [row('original001', 'Exact Song'), row('remixed0001', 'Exact Song Remix'), row('covered0001', 'Exact Song Cover'), row('second00001', 'Exact Song')] })))
+    const p = youtube(cfg({ YOUTUBE_API_KEY: 'k' }))
+    const r = await p.alternatives({ title: 'Exact Song', artist: 'Artist', duration: 200, exclude: ['original001'] }, 'US', 6)
+    expect(r.map((x) => x.ref)).toEqual(['second00001'])
+  })
 })
 
 describe('http api', () => {
@@ -75,5 +84,17 @@ describe('http api', () => {
     vi.stubGlobal('fetch', vi.fn(async () => new Response(new Uint8Array([0xff, 0xfb]), { status: 206, headers: { 'content-type': 'audio/mpeg' } })))
     const app = await buildApp(cfg()); const r = (await app.inject('/v1/playback/audius:abc')).json().playback
     expect(r).toMatchObject({ kind: 'audio', fullLength: true, verified: true }); expect(r.url).toContain('/tracks/abc/stream'); await app.close()
+  })
+})
+
+import { judgeRecording } from '../src/match.js'
+describe('judgeRecording (same recording across catalogues)', () => {
+  const o = { title: 'Hai Re (Telugu)', artist: 'Anirudh Ravichander, Thaman S, Kalyan Chakravarthy', duration: 206 }
+  it('accepts the same recording worded differently', () => expect(judgeRecording(o, { id: '1', title: 'Hai Re (From "Itllu Arjuna")', artist: 'S.S. Thaman, Anirudh Ravichander & Kalyan Chakravarthy', duration: 205 }).ok).toBe(true))
+  it('rejects covers, other languages and different lengths', () => {
+    expect(judgeRecording(o, { id: '2', title: 'Hai Re cover', artist: 'Anirudh Ravichander', duration: 206 }).ok).toBe(false)
+    expect(judgeRecording(o, { id: '3', title: 'Hai Re (Hindi)', artist: 'Anirudh Ravichander', duration: 206 }).ok).toBe(false)
+    expect(judgeRecording(o, { id: '4', title: 'Hai Re', artist: 'Anirudh Ravichander', duration: 260 }).ok).toBe(false)
+    expect(judgeRecording(o, { id: '5', title: 'Hai Re (Sped Up)', artist: 'Anirudh Ravichander', duration: 206 }).ok).toBe(false)
   })
 })

@@ -40,7 +40,7 @@ export function itunes(cfg: Config): Provider {
         const t = ((await getJson(url('/lookup', { id: ref, country: cc(o.region) }))).results ?? []).find((r: any) => r.previewUrl)
         if (!t) throw new PlaybackUnavailable('no preview exists for this track')
         const p = await probeAudio(t.previewUrl)
-        return { kind: 'preview', provider: 'itunes', url: t.previewUrl, fullLength: false, seconds: 30, verified: p.bytes > 0 }
+        return { kind: 'preview', provider: 'itunes', url: t.previewUrl, fullLength: false, seconds: 30, verified: p.bytes > 0, cors: p.cors }
       },
     },
   }

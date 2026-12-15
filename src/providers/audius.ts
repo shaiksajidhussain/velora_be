@@ -42,7 +42,7 @@ export function audius(cfg: Config): Provider {
         // The official stream endpoint redirects to a storage node; the browser follows it itself.
         const url = `${base}/tracks/${encodeURIComponent(ref)}/stream?app_name=${app}`
         const p = await probeAudio(url).catch((e) => { throw e instanceof PlaybackUnavailable ? e : new PlaybackUnavailable('audio host unreachable') })
-        return { kind: 'audio', provider: 'audius', url, fullLength: true, verified: true, mime: p.mime, attribution: 'Streamed from Audius; credit the artist.' }
+        return { kind: 'audio', provider: 'audius', url, fullLength: true, verified: true, mime: p.mime, cors: p.cors, attribution: 'Streamed from Audius; credit the artist.' }
       },
     },
   }

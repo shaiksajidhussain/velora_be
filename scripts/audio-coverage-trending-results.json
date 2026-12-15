@@ -1,0 +1,996 @@
+{
+ "songs": 25,
+ "full": 0,
+ "previewOnly": 6,
+ "none": 19,
+ "byLanguage": {
+  "named": {
+   "n": 1,
+   "full": 0,
+   "preview": 1,
+   "none": 0
+  },
+  "telugu": {
+   "n": 8,
+   "full": 0,
+   "preview": 3,
+   "none": 5
+  },
+  "tamil": {
+   "n": 8,
+   "full": 0,
+   "preview": 1,
+   "none": 7
+  },
+  "hindi": {
+   "n": 8,
+   "full": 0,
+   "preview": 1,
+   "none": 7
+  }
+ },
+ "bySource": {
+  "audius": {
+   "asked": 25,
+   "exactMatch": 0
+  },
+  "internetarchive": {
+   "asked": 25,
+   "exactMatch": 0
+  },
+  "deezer": {
+   "asked": 25,
+   "exactMatch": 0
+  },
+  "itunes": {
+   "asked": 25,
+   "exactMatch": 6
+  }
+ },
+ "rows": [
+  {
+   "lang": "named",
+   "q": "Alaka Loova",
+   "song": "Alaakaa Loova (From \"O.M: Operation Mole\") — Sai Abhyankkar, Rokesh",
+   "dur": 211,
+   "full": null,
+   "preview": "Apple (30 s preview): Alaakaa Loova (From \"O.M: Operation Mole\")",
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 2,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 9,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "telugu-trending",
+   "q": "Basinga Balaalu",
+   "song": "Basinga Balaalu — Srinidhi Narella, Swamy Naresh & Kalyan Keys",
+   "dur": 262,
+   "full": null,
+   "preview": null,
+   "tried": [
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    }
+   ]
+  },
+  {
+   "lang": "telugu-trending",
+   "q": "Veera Veera",
+   "song": "Veera Veera — Ritesh G Rao, Sai Abhyankkar & Kasarla Shyam",
+   "dur": 239,
+   "full": null,
+   "preview": null,
+   "tried": [
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 15,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 10,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    }
+   ]
+  },
+  {
+   "lang": "telugu-trending",
+   "q": "Mallepoola Pallaki",
+   "song": "Mallepoola Pallaki — Dappu Srinu",
+   "dur": 183,
+   "full": null,
+   "preview": "Apple (30 s preview): Mallepoola Pallaki (From \"Irumudi\")",
+   "tried": [
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 4,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "telugu-trending",
+   "q": "Yeshanagula",
+   "song": "Yeshanagula — Singer Prabha, Jangi Reddy, Anirudh Ravichander & Kasarla Shyam",
+   "dur": 192,
+   "full": null,
+   "preview": "Apple (30 s preview): Yeshanagula (From \"The Paradise\")",
+   "tried": [
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 1,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 2,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "telugu-trending",
+   "q": "Alaakaa Loova",
+   "song": "Alaakaa Loova — Sai Abhyankkar, Ram Miriyala & Arun Kaundinya",
+   "dur": 253,
+   "full": null,
+   "preview": null,
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 2,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 9,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    }
+   ]
+  },
+  {
+   "lang": "telugu-trending",
+   "q": "Yeshanagula",
+   "song": "Yeshanagula — Singer Prabha & Jangi Reddy",
+   "dur": 202,
+   "full": null,
+   "preview": null,
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 1,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 2,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    }
+   ]
+  },
+  {
+   "lang": "telugu-trending",
+   "q": "Endhayya Saami",
+   "song": "Endhayya Saami — Ajay-Atul, Karthik, Shweta Mohan & Varadaraj Chikkaballapura",
+   "dur": 330,
+   "full": null,
+   "preview": "Apple (30 s preview): Endhayya Saami (From \"Ranabaali\")",
+   "tried": [
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 4,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "telugu-trending",
+   "q": "Ruku Ruku Rukmini",
+   "song": "Ruku Ruku Rukmini — Anurag Kulkarni",
+   "dur": 233,
+   "full": null,
+   "preview": null,
+   "tried": [
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 2,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    }
+   ]
+  },
+  {
+   "lang": "tamil-trending",
+   "q": "Veezha Veera",
+   "song": "Veezha Veera — Tippu & Sai Abhyankkar",
+   "dur": 239,
+   "full": null,
+   "preview": "Apple (30 s preview): Veezha Veera (From \"O.M: Operation Mole\")",
+   "tried": [
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 1,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 14,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 3,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "tamil-trending",
+   "q": "Aeroplane",
+   "song": "Aeroplane — Paal Dabba",
+   "dur": 231,
+   "full": null,
+   "preview": null,
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 15,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 2,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 2,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    }
+   ]
+  },
+  {
+   "lang": "tamil-trending",
+   "q": "Alaakaa Loova",
+   "song": "Alaakaa Loova — Sai Abhyankkar, Kumaar & Romy",
+   "dur": 253,
+   "full": null,
+   "preview": null,
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 2,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 9,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    }
+   ]
+  },
+  {
+   "lang": "tamil-trending",
+   "q": "Aasa Aththaan",
+   "song": "Aasa Aththaan — Shivani Panneerselvam, G. V. Prakash Kumar & Yugabharathi",
+   "dur": 304,
+   "full": null,
+   "preview": null,
+   "tried": [
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 1,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    }
+   ]
+  },
+  {
+   "lang": "tamil-trending",
+   "q": "Aeroplane",
+   "song": "Aeroplane — Gana Bala, Sushin Shyam & Rajpriyan",
+   "dur": 151,
+   "full": null,
+   "preview": null,
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 15,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 2,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 6,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    }
+   ]
+  },
+  {
+   "lang": "tamil-trending",
+   "q": "Radhimaa",
+   "song": "Radhimaa — Sai Abhyankkar, Nargis Teji, Asma Teji & Sai Smriti",
+   "dur": 348,
+   "full": null,
+   "preview": null,
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 15,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 3,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 2,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    }
+   ]
+  },
+  {
+   "lang": "tamil-trending",
+   "q": "Karuppa Kooda Va",
+   "song": "Karuppa Kooda Va — Sai Abhyankkar & V.M. Mahalingam",
+   "dur": 264,
+   "full": null,
+   "preview": null,
+   "tried": [
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 15,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    }
+   ]
+  },
+  {
+   "lang": "tamil-trending",
+   "q": "Pavazha Malli",
+   "song": "Pavazha Malli — Sai Abhyankkar & Shruti Haasan",
+   "dur": 309,
+   "full": null,
+   "preview": null,
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 4,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 3,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    }
+   ]
+  },
+  {
+   "lang": "hindi-trending",
+   "q": "Dilruba Dilnasheen",
+   "song": "Dilruba Dilnasheen — Rito Riba",
+   "dur": 178,
+   "full": null,
+   "preview": null,
+   "tried": [
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 2,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    }
+   ]
+  },
+  {
+   "lang": "hindi-trending",
+   "q": "Casa Tupka Anthemo (feat. Priyanshi Srivastava)",
+   "song": "Casa Tupka Anthemo (feat. Priyanshi Srivastava) — Yo Yo Honey Singh",
+   "dur": 186,
+   "full": null,
+   "preview": "Apple (30 s preview): Casa Tupka Anthemo (feat. Priyanshi)",
+   "tried": [
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 2,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "hindi-trending",
+   "q": "Ji Ji Re Ji (From \"Eetha\")",
+   "song": "Ji Ji Re Ji (From \"Eetha\") — Shreya Ghoshal & Ajay Gogavale",
+   "dur": 244,
+   "full": null,
+   "preview": null,
+   "tried": [
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 15,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 15,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    }
+   ]
+  },
+  {
+   "lang": "hindi-trending",
+   "q": "Tu Mil Jaaye",
+   "song": "Tu Mil Jaaye — Arijit Singh, Madhubanti Bagchi, Sachin-Jigar & Kumaar",
+   "dur": 223,
+   "full": null,
+   "preview": null,
+   "tried": [
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 1,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 15,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    }
+   ]
+  },
+  {
+   "lang": "hindi-trending",
+   "q": "Shararat",
+   "song": "Shararat — Madhubanti Bagchi, Jasmine Sandlas & Shashwat Sachdev",
+   "dur": 229,
+   "full": null,
+   "preview": null,
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 15,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 3,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 3,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    }
+   ]
+  },
+  {
+   "lang": "hindi-trending",
+   "q": "Mirch Masala",
+   "song": "Mirch Masala — Shreya Ghoshal, Madhura Datar, Ajay Gogavale & Amitabh Bhattacharya",
+   "dur": 158,
+   "full": null,
+   "preview": null,
+   "tried": [
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 5,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    }
+   ]
+  },
+  {
+   "lang": "hindi-trending",
+   "q": "Jhumka Patola",
+   "song": "Jhumka Patola — Shreya Ghoshal, Himesh Reshammiya & Sonia Kapoor Reshammiya",
+   "dur": 218,
+   "full": null,
+   "preview": null,
+   "tried": [
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 1,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    }
+   ]
+  },
+  {
+   "lang": "hindi-trending",
+   "q": "Dil Ka Kya Kare 2.0",
+   "song": "Dil Ka Kya Kare 2.0 — Audrey Piano, Kavita Krishnamurthy, BLUK & Sid Paul",
+   "dur": 238,
+   "full": null,
+   "preview": null,
+   "tried": [
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 4,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    }
+   ]
+  }
+ ]
+}

@@ -7,7 +7,11 @@ import { itunes, itunesCollections } from './providers/itunes.js'
 import { jamendo } from './providers/jamendo.js'
 import { youtube } from './providers/youtube.js'
 import { ytmusic } from './providers/ytmusic.js'
+import { jiosaavn } from './providers/jiosaavn.js'
+import { audiomack, audiomackCollections } from './providers/audiomack.js'
 import { lrclib } from './providers/lrclib.js'
+import { createAudioResolver } from './audio/resolver.js'
+import { providerPolicy } from './provider-policy.js'
 
 export type ProviderNote = { provider: string; ok: boolean; error?: string; ms: number }
 const TTL = { search: 15 * 60e3, suggest: 30 * 60e3, trending: 30 * 60e3, entity: 60 * 60e3, lyrics: 24 * 3600e3, playback: 10 * 60e3 }
@@ -20,15 +24,18 @@ export const splitId = (id: string): [string, string] => { const i = id.indexOf(
 
 export function createCatalog(cfg: Config) {
   const yt = youtube(cfg), ytm = ytmusic(cfg)
-  // YouTube first: it is the main catalogue; Audius and Apple previews follow as optional providers.
-  const providers: Provider[] = [ytm, yt, audius(cfg), itunes(cfg), jamendo(cfg)]
+  // Provider availability is a product policy, not a user setting. Keep dormant implementations registered so status and future re-enabling stay central.
+  const am = audiomack(cfg), jio = jiosaavn(cfg)
+  const providers: Provider[] = [jio, ytm, yt, audius(cfg), itunes(cfg), jamendo(cfg), am]
   const cache = new Cache(2000)
+  const audio = createAudioResolver(cfg, undefined, async (q, region) => (await ytm.metadata!.search(q, { region, limit: 8 })).map((t) => ({ ref: t.ref, title: t.title, artist: t.artist, duration: t.duration })))
   const byId = (id: string) => { const p = providers.find((x) => x.id === id); if (!p) throw new HttpError(404, 'unknown-provider', `no provider "${id}"`); return p }
-  const live = (only?: string[]) => providers.filter((p) => p.configured() && p.metadata && (!only?.length || only.includes(p.id)))
+  const enabled = (p: Provider) => p.id !== 'audiomack' || providerPolicy.audiomack
+  const live = (only?: string[]) => providers.filter((p) => enabled(p) && p.configured() && p.metadata && (!only?.length || only.includes(p.id)))
   const interleave = (lists: Track[][]) => { const out: Track[] = []; for (let i = 0; lists.some((l) => i < l.length); i++) for (const l of lists) if (l[i]) out.push(l[i]); return out }
 
   return {
-    cfg, providers, cache, youtube: yt, ytmusic: ytm,
+    cfg, providers, cache, audio, youtube: yt, ytmusic: ytm,
     async search(q: string, o: { region: string; limit: number; providers?: string[]; collections?: boolean }) {
       const notes: ProviderNote[] = []
       const key = `search|${o.region}|${o.limit}|${o.providers?.join(',') ?? ''}|${o.collections ? 1 : 0}|${q.toLowerCase()}`
@@ -39,8 +46,10 @@ export function createCatalog(cfg: Config) {
         if (o.collections) {
           const c = await Promise.all([
             ps.some((p) => p.id === 'audius') ? audiusCollections(cfg, q, 5).catch(() => null) : null,
+            ps.some((p) => p.id === 'audiomack') ? audiomackCollections(cfg, q, 5).catch(() => null) : null,
             ps.some((p) => p.id === 'itunes') ? itunesCollections(cfg, q, o.region, 5).catch(() => null) : null,
             ps.some((p) => p.id === 'ytmusic') ? ytm.metadata!.searchCollections!(q, { region: o.region, limit: 5 }).catch(() => null) : null,
+            ps.some((p) => p.id === 'jiosaavn') ? jio.metadata!.searchCollections!(q, { region: o.region, limit: 5 }).catch(() => null) : null,
           ])
           albums = c.flatMap((x) => x?.albums ?? []); artists = c.flatMap((x) => x?.artists ?? []); playlists = c.flatMap((x) => (x as any)?.playlists ?? [])
         }
@@ -91,13 +100,19 @@ export function createCatalog(cfg: Config) {
       const [pid, ref] = splitId(id); const p = byId(pid)
       if (!p.configured()) throw new NotConfigured(`${p.label} is not configured`)
       if (!p.playback) throw new PlaybackUnavailable(`${p.label} offers no playback`)
+      if (p.expiringUrls) return p.playback.resolve(ref, { region })   // signed links expire in seconds: minted fresh every time
       return cache.wrap(`play|${id}|${region}`, TTL.playback, () => p.playback!.resolve(ref, { region }), 0)
     },
-    /** Another embeddable upload of the same song: official YouTube when it is configured, else the experimental provider. */
-    async alternative(s: { title: string; artist: string; duration: number; exclude: string }, region: string): Promise<Track | null> {
-      const p = yt.configured() ? yt : ytm.configured() ? ytm : null
-      if (!p) throw new NotConfigured('no YouTube provider is configured')
-      return p.alternative(s, region)
+    /** A finite, ranked set of other embeddable uploads of the exact recording. */
+    async alternatives(s: { title: string; artist: string; duration: number; exclude: string[] }, region: string, limit = 5): Promise<Track[]> {
+      const out: Track[] = [], seen = new Set(s.exclude)
+      for (const p of [yt, ytm]) {
+        if (!p.configured() || out.length >= limit) continue
+        const rows = await p.alternatives({ ...s, exclude: [...seen] }, region, limit - out.length).catch(() => [])
+        for (const t of rows) if (!seen.has(t.ref)) { seen.add(t.ref); out.push(t) }
+      }
+      if (!yt.configured() && !ytm.configured()) throw new NotConfigured('no YouTube provider is configured')
+      return out
     },
     async lyrics(q: { title: string; artist: string; duration?: number }): Promise<Lyrics | null> {
       return cache.wrap(`lyr|${q.title.toLowerCase()}|${q.artist.toLowerCase()}|${Math.round((q.duration ?? 0) / 5)}`, TTL.lyrics, () => lrclib(cfg, q).then((v) => v ?? null))
@@ -106,7 +121,8 @@ export function createCatalog(cfg: Config) {
       return Promise.all(providers.map(async (p) => {
         let reachable: boolean | undefined, latencyMs: number | undefined
         if (probe && p.configured() && p.probe) { const t = Date.now(); try { await p.probe(); reachable = true } catch { reachable = false } latencyMs = Date.now() - t }
-        return { id: p.id, label: p.label, configured: p.configured(), needs: p.configured() ? undefined : p.needs, capabilities: p.capabilities, playbackKind: p.id === 'youtube' || p.id === 'ytmusic' ? 'embed' : p.id === 'itunes' ? 'preview' : 'audio', reachable, latencyMs, terms: p.terms, quota: p.id === 'youtube' && p.configured() ? yt.quota() : undefined }
+        const configured = enabled(p) && p.configured()
+        return { id: p.id, label: p.label, configured, needs: configured || p.id === 'audiomack' ? undefined : p.needs, capabilities: p.capabilities, playbackKind: p.id === 'youtube' || p.id === 'ytmusic' ? 'embed' : p.id === 'itunes' ? 'preview' : p.id === 'jiosaavn' ? 'resolve' : 'audio', reachable, latencyMs, terms: p.id === 'audiomack' && !providerPolicy.audiomack ? 'Disabled by VELORA provider policy; implementation retained for future use.' : p.terms, quota: p.id === 'youtube' && configured ? yt.quota() : undefined }
       }))
     },
   }

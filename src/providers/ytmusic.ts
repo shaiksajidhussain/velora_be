@@ -2,7 +2,7 @@ import { Innertube } from 'youtubei.js'
 import type { Config } from '../config.js'
 import type { Album, Artist, Collection, Playlist, Provider, Shelf, Track } from '../types.js'
 import { HttpError, PlaybackUnavailable } from '../errors.js'
-import { pickAlternative } from '../match.js'
+import { judgeRecording } from '../match.js'
 
 /**
  * EXPERIMENTAL, local catalogue testing only. YouTube Music metadata through YouTube.js (an unofficial InnerTube client).
@@ -18,7 +18,8 @@ const biggest = (a?: { url: string; width?: number }[]) => (a?.length ? [...a].s
 const txt = (v: any): string => (typeof v === 'string' ? v : v?.text ?? '')
 const timeout = <T>(p: Promise<T>, ms = 12000): Promise<T> => Promise.race([p, new Promise<T>((_, r) => setTimeout(() => r(new HttpError(502, 'upstream', 'YouTube Music timed out')), ms))])
 
-export function ytmusic(cfg: Config): Provider & { alternative: (s: { title: string; artist: string; duration: number; exclude: string }, region: string) => Promise<Track | null> } {
+type AlternativeQuery = { title: string; artist: string; duration: number; exclude: string[] }
+export function ytmusic(cfg: Config): Provider & { alternatives: (s: AlternativeQuery, region: string, limit?: number) => Promise<Track[]> } {
   const clients = new Map<string, Promise<Innertube>>()
   const client = (region: string) => {
     const k = /^[A-Z]{2}$/.test(region) ? region : 'US'
@@ -71,6 +72,14 @@ export function ytmusic(cfg: Config): Provider & { alternative: (s: { title: str
     let rows = tracksOf(await songs(yt, q, 'song')); if (rows.length < 3) rows = [...rows, ...tracksOf(await songs(yt, q, 'video')).filter((v) => !rows.some((r) => r.ref === v.ref))]
     return rows.slice(0, limit)
   })
+  const ensureEmbeddable = async (ref: string) => {
+    if (!/^[\w-]{11}$/.test(ref)) throw new PlaybackUnavailable('bad video id')
+    const r = await fetch('https://www.youtube.com/oembed?format=json&url=' + encodeURIComponent('https://www.youtube.com/watch?v=' + ref), { signal: AbortSignal.timeout(8000) }).catch(() => null)
+    if (!r) throw new PlaybackUnavailable('could not check this video')
+    if (r.status === 401) throw new PlaybackUnavailable('the owner does not allow this video to be played outside YouTube')
+    if (r.status === 404) throw new PlaybackUnavailable('this video is private or no longer exists')
+    if (!r.ok) throw new PlaybackUnavailable(`YouTube answered ${r.status}`)
+  }
 
   return {
     id: 'ytmusic', label: 'YouTube Music (experimental)', configured: () => cfg.innertube, needs: 'INNERTUBE_EXPERIMENTAL=1',
@@ -142,19 +151,17 @@ export function ytmusic(cfg: Config): Provider & { alternative: (s: { title: str
     playback: {
       // Keyless, official oEmbed: 200 = may be embedded, 401 = the owner disabled embedding, 404 = gone/private. Says nothing of regional blocks.
       async resolve(ref) {
-        if (!/^[\w-]{11}$/.test(ref)) throw new PlaybackUnavailable('bad video id')
-        const r = await fetch('https://www.youtube.com/oembed?format=json&url=' + encodeURIComponent('https://www.youtube.com/watch?v=' + ref), { signal: AbortSignal.timeout(8000) }).catch(() => null)
-        if (!r) throw new PlaybackUnavailable('could not check this video')
-        if (r.status === 401) throw new PlaybackUnavailable('the owner does not allow this video to be played outside YouTube')
-        if (r.status === 404) throw new PlaybackUnavailable('this video is private or no longer exists')
-        if (!r.ok) throw new PlaybackUnavailable(`YouTube answered ${r.status}`)
+        await ensureEmbeddable(ref)
         return { kind: 'embed', provider: 'youtube', videoId: ref, fullLength: true, note: 'Plays in YouTube\'s own visible player only: video must stay on screen, no background playback.' }
       },
     },
-    alternative: async (s, region) => {
-      const items = await search(`${s.title} ${s.artist.split(',')[0]}`.slice(0, 100), region, 15)
-      const m = pickAlternative({ title: s.title, artist: s.artist, duration: s.duration }, items.map((t) => ({ id: t.ref, title: t.title, artist: t.artist, art: t.art, duration: t.duration })), s.exclude)
-      return m ? items.find((t) => t.ref === m.id) ?? null : null
+    alternatives: async (s, region, limit = 5) => {
+      const items = await search(`${s.title} ${s.artist.split(',')[0]}`.slice(0, 100), region, 25), skip = new Set(s.exclude)
+      const exact = items.map((t) => ({ t, v: judgeRecording(s, { id: t.ref, title: t.title + (t.album ? ` (${t.album})` : ''), artist: t.artist, duration: t.duration }) }))
+        .filter((x) => !skip.has(x.t.ref) && x.v.ok).sort((a, b) => b.v.score - a.v.score)
+      const out: Track[] = []
+      for (const x of exact) { try { await ensureEmbeddable(x.t.ref); out.push(x.t) } catch { /* prohibited */ } if (out.length >= limit) break }
+      return out
     },
   }
 }

@@ -1,7 +1,7 @@
-export type PlaybackMode = 'full' | 'preview' | 'embed'
+export type PlaybackMode = 'full' | 'preview' | 'embed' | 'resolve'   // 'resolve': catalogue-only entry, audio is found by the audio resolver
 export type Track = {
   id: string; provider: string; ref: string; title: string; artist: string; album?: string; art?: string
-  duration: number; explicit?: boolean; year?: number
+  duration: number; explicit?: boolean; year?: number; language?: string; label?: string; isrc?: string
   /** What playing this track can give: full-length audio, a short preview, or only the provider's own visible player. */
   playback: PlaybackMode
 }
@@ -15,8 +15,10 @@ export type Lyrics = { source: string; synced: { time: number; text: string }[];
 
 /** How a track can be played. `audio` and `preview` are plain audio URLs the browser fetches itself; the backend never carries audio. */
 export type PlaybackInfo =
-  | { kind: 'audio'; provider: string; url: string; fullLength: true; verified: boolean; mime?: string; attribution?: string }
-  | { kind: 'preview'; provider: string; url: string; fullLength: false; seconds: number; verified: boolean }
+  | { kind: 'audio'; provider: string; url: string; fullLength: true; verified: boolean; mime?: string; cors?: boolean; seekable?: boolean; attribution?: string
+      /** The URL stops working after this many seconds (signed links): ask again just before playing, and again after a stall or a seek that fails. */
+      expiresInSec?: number }
+  | { kind: 'preview'; provider: string; url: string; fullLength: false; seconds: number; verified: boolean; cors?: boolean }
   | { kind: 'embed'; provider: string; videoId: string; fullLength: true; note: string }
 
 export type Ctx = { region: string; signal?: AbortSignal }
@@ -43,7 +45,11 @@ export type Provider = {
   id: string; label: string
   /** false when a key is needed and none is set */
   configured: () => boolean
+  /** Experimental: only used when asked for by id (never part of the default provider set). */
+  optIn?: boolean
   needs?: string
+  /** Playback URLs are short-lived signed links: never cached, always minted just before use. */
+  expiringUrls?: boolean
   terms: string
   metadata?: MetadataSource
   playback?: PlaybackSource

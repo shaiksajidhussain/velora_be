@@ -23,7 +23,7 @@ export function jamendo(cfg: Config): Provider {
       async resolve(ref) {
         const t = (await getJson(url({ id: ref }))).results?.[0]; if (!t?.audio) throw new PlaybackUnavailable('Jamendo has no stream for this track')
         const p = await probeAudio(t.audio)
-        return { kind: 'audio', provider: 'jamendo', url: t.audio, fullLength: true, verified: true, mime: p.mime, attribution: `Jamendo, Creative Commons${t.license_ccurl ? ' (' + t.license_ccurl + ')' : ''}` }
+        return { kind: 'audio', provider: 'jamendo', url: t.audio, fullLength: true, verified: true, mime: p.mime, cors: p.cors, attribution: `Jamendo, Creative Commons${t.license_ccurl ? ' (' + t.license_ccurl + ')' : ''}` }
       },
     },
   }

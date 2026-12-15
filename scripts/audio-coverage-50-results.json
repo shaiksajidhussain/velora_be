@@ -1,0 +1,1129 @@
+{
+ "songs": 29,
+ "full": 0,
+ "previewOnly": 25,
+ "none": 4,
+ "byLanguage": {
+  "named": {
+   "n": 6,
+   "full": 0,
+   "preview": 6,
+   "none": 0
+  },
+  "malayalam": {
+   "n": 5,
+   "full": 0,
+   "preview": 4,
+   "none": 1
+  },
+  "korean": {
+   "n": 6,
+   "full": 0,
+   "preview": 4,
+   "none": 2
+  },
+  "international": {
+   "n": 12,
+   "full": 0,
+   "preview": 11,
+   "none": 1
+  }
+ },
+ "bySource": {
+  "audius": {
+   "asked": 29,
+   "exactMatch": 0
+  },
+  "internetarchive": {
+   "asked": 29,
+   "exactMatch": 0
+  },
+  "deezer": {
+   "asked": 29,
+   "exactMatch": 0
+  },
+  "itunes": {
+   "asked": 29,
+   "exactMatch": 25
+  }
+ },
+ "rows": [
+  {
+   "lang": "named",
+   "q": "Hai Re Itlu Arjuna",
+   "song": "Hai Re (Telugu) — Anirudh Ravichander, Thaman S, Kalyan Chakravarthy",
+   "dur": 206,
+   "full": null,
+   "preview": "Apple (30 s preview): Hai Re (From \"Itllu Arjuna\")",
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 15,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 4,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 15,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "named",
+   "q": "Chinni Chinni Itlu Arjuna",
+   "song": "Chinni Chinni — Mohit Chauhan, Thaman S, Kalyan Chakravarthy",
+   "dur": 251,
+   "full": null,
+   "preview": "Apple (30 s preview): Chinni Chinni (From \"Itllu Arjuna\")",
+   "tried": [
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 15,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 2,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "named",
+   "q": "Yellow Chunni Itlu Arjuna",
+   "song": "Yellow Chunni — Vishal Mishra, Thaman S",
+   "dur": 212,
+   "full": null,
+   "preview": "Apple (30 s preview): Yellow Chunni (From \"Itllu Arjuna\")",
+   "tried": [
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 2,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "named",
+   "q": "Lose My Mind Don Toliver",
+   "song": "Lose My Mind [From F1® The Movie] (feat. Doja Cat) — Don Toliver",
+   "dur": 210,
+   "full": null,
+   "preview": "Apple (30 s preview): Lose My Mind (feat. Doja Cat)",
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 15,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 4,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 14,
+     "matched": true
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    }
+   ]
+  },
+  {
+   "lang": "named",
+   "q": "Tum Hi Ho Arijit Singh",
+   "song": "Tum Hi Ho — Arijit Singh",
+   "dur": 262,
+   "full": null,
+   "preview": "Apple (30 s preview): Tum Hi Ho",
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 27,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 4,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 15,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "named",
+   "q": "Gehra Hua Dhurandhar",
+   "song": "Gehra Hua (From \"Dhurandhar\") — Shashwat Sachdev, Arijit Singh, Armaan Khan, Irshad Kamil",
+   "dur": 363,
+   "full": null,
+   "preview": "Apple (30 s preview): Gehra Hua (From \"Dhurandhar\")",
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 1,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 3,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 15,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "malayalam",
+   "q": "Jimikki Kammal",
+   "song": "Entammede Jimikki Kammal — Shaan Rahman, Vineeth Sreenivasan, Renjith Unni, Anil Panachooran",
+   "dur": 202,
+   "full": null,
+   "preview": "Apple (30 s preview): Entammede Jimikki Kammal",
+   "tried": [
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 6,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "malayalam",
+   "q": "Kudukku Pottiya",
+   "song": "Kudukku — Vineeth Sreenivasan",
+   "dur": 158,
+   "full": null,
+   "preview": "Apple (30 s preview): Kudukku",
+   "tried": [
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 7,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 1,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "malayalam",
+   "q": "Aaradhike Ambili",
+   "song": "Aaraadhike — Vishnu Vijay, Sooraj Santhosh, Madhuvanthi Narayan",
+   "dur": 361,
+   "full": null,
+   "preview": "Apple (30 s preview): Aaraadhike (From \"Ambili\")",
+   "tried": [
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 1,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 6,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 2,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "malayalam",
+   "q": "Manike Mage Hithe Malayalam",
+   "song": "Manike Mage Hithe (Malayalam & Tamil Version) — Chamath Sangeeth, Yohani, Anas Shajahan",
+   "dur": 160,
+   "full": null,
+   "preview": null,
+   "tried": [
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 15,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 3,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    }
+   ]
+  },
+  {
+   "lang": "malayalam",
+   "q": "Entammede Jimikki Kammal",
+   "song": "Entammede Jimikki Kammal — Shaan Rahman, Vineeth Sreenivasan, Renjith Unni, Anil Panachooran",
+   "dur": 202,
+   "full": null,
+   "preview": "Apple (30 s preview): Entammede Jimikki Kammal",
+   "tried": [
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 6,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "korean",
+   "q": "Dynamite BTS",
+   "song": "Dynamite — BTS",
+   "dur": 200,
+   "full": null,
+   "preview": "Apple (30 s preview): Dynamite",
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 21,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 3,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 15,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "korean",
+   "q": "How You Like That BLACKPINK",
+   "song": "How You Like That — BLACKPINK",
+   "dur": 182,
+   "full": null,
+   "preview": "Apple (30 s preview): How You Like That",
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 10,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 4,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 15,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "korean",
+   "q": "Seven Jungkook",
+   "song": "Seven - Explicit Ver. (feat. Latto) — Jung Kook",
+   "dur": 185,
+   "full": null,
+   "preview": "Apple (30 s preview): Seven (Clean Ver.)",
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 17,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 4,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 15,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "korean",
+   "q": "Super Shy NewJeans",
+   "song": "Super Shy — NewJeans",
+   "dur": 155,
+   "full": null,
+   "preview": "Apple (30 s preview): Super Shy",
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 16,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 3,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 15,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "korean",
+   "q": "Love Dive IVE",
+   "song": "LOVE DIVE — IVE",
+   "dur": 178,
+   "full": null,
+   "preview": null,
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 25,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 2,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 15,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    }
+   ]
+  },
+  {
+   "lang": "korean",
+   "q": "Cupid FIFTY FIFTY",
+   "song": "Cupid (Twin Version) — FIFTY FIFTY",
+   "dur": 175,
+   "full": null,
+   "preview": null,
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 17,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 3,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 15,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    }
+   ]
+  },
+  {
+   "lang": "international",
+   "q": "Blinding Lights The Weeknd",
+   "song": "Blinding Lights — The Weeknd",
+   "dur": 202,
+   "full": null,
+   "preview": "Apple (30 s preview): Blinding Lights",
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 23,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 3,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 10,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "international",
+   "q": "Flowers Miley Cyrus",
+   "song": "Flowers — Miley Cyrus",
+   "dur": 201,
+   "full": null,
+   "preview": "Apple (30 s preview): Flowers",
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 22,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 4,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 15,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "international",
+   "q": "As It Was Harry Styles",
+   "song": "As It Was — Harry Styles",
+   "dur": 168,
+   "full": null,
+   "preview": "Apple (30 s preview): As It Was",
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 16,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 3,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 15,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "international",
+   "q": "Anti-Hero Taylor Swift",
+   "song": "Anti-Hero — Taylor Swift",
+   "dur": 201,
+   "full": null,
+   "preview": null,
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 19,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 4,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 15,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    }
+   ]
+  },
+  {
+   "lang": "international",
+   "q": "Espresso Sabrina Carpenter",
+   "song": "Espresso — Sabrina Carpenter",
+   "dur": 176,
+   "full": null,
+   "preview": "Apple (30 s preview): Espresso",
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 17,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 4,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 15,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "international",
+   "q": "Starboy The Weeknd",
+   "song": "Starboy (feat. Daft Punk) — The Weeknd",
+   "dur": 231,
+   "full": null,
+   "preview": "Apple (30 s preview): Starboy (feat. Daft Punk)",
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 23,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 4,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 15,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "international",
+   "q": "Uptown Funk Bruno Mars",
+   "song": "Uptown Funk (feat. Bruno Mars) — Mark Ronson",
+   "dur": 270,
+   "full": null,
+   "preview": "Apple (30 s preview): Uptown Funk (feat. Bruno Mars)",
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 15,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 4,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 13,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "international",
+   "q": "Someone Like You Adele",
+   "song": "Someone Like You — Adele",
+   "dur": 286,
+   "full": null,
+   "preview": "Apple (30 s preview): Someone Like You",
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 23,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 2,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 15,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "international",
+   "q": "bad guy Billie Eilish",
+   "song": "bad guy — Billie Eilish",
+   "dur": 195,
+   "full": null,
+   "preview": "Apple (30 s preview): bad guy",
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 28,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 4,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 12,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "international",
+   "q": "Sunflower Post Malone",
+   "song": "Sunflower (Spider-Man: Into the Spider-Verse) — Post Malone, Swae Lee",
+   "dur": 159,
+   "full": null,
+   "preview": "Apple (30 s preview): Sunflower (Spider-Man: Into the Spider-Verse)",
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 18,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 3,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 13,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "international",
+   "q": "Shape of You Ed Sheeran",
+   "song": "Shape of You — Ed Sheeran",
+   "dur": 234,
+   "full": null,
+   "preview": "Apple (30 s preview): Shape of You",
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 19,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 3,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 15,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "lang": "international",
+   "q": "Believer Imagine Dragons",
+   "song": "Believer — Imagine Dragons",
+   "dur": 205,
+   "full": null,
+   "preview": "Apple (30 s preview): Believer",
+   "tried": [
+    {
+     "source": "audius",
+     "kind": "full",
+     "candidates": 23,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "internetarchive",
+     "kind": "full",
+     "candidates": 4,
+     "matched": false,
+     "note": "no candidate is the same recording"
+    },
+    {
+     "source": "itunes",
+     "kind": "preview",
+     "candidates": 15,
+     "matched": true
+    },
+    {
+     "source": "deezer",
+     "kind": "preview",
+     "candidates": 0,
+     "matched": false,
+     "note": "nothing found"
+    }
+   ]
+  }
+ ]
+}

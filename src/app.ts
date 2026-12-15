@@ -66,11 +66,21 @@ export async function buildApp(cfg: Config = loadConfig(), catalog: Catalog = cr
     // Never cached by the browser for long: audio hosts can fall over between calls.
     reply.header('cache-control', 'no-store'); return { id, playback: await catalog.playback(id, r) }
   })
-  /** Another embeddable YouTube upload of the same song (same title, artist and length), when the first one refuses to play. */
-  app.get('/v1/alternative', search, async (req, reply) => {
+  /**
+   * Authorised audio for a recording discovery named: a full-length match if one exists, else a labelled 30 s preview, else nothing.
+   * Never a cover, remix or other song (see judgeRecording). Independent of which provider found the song.
+   */
+  app.get('/v1/audio/resolve', search, async (req, reply) => {
     const q = req.query as Record<string, unknown>
-    const t = await catalog.alternative({ title: text(q.title, 'title'), artist: text(q.artist, 'artist'), duration: Number(q.duration) || 0, exclude: text(q.exclude, 'exclude', 1, 20) }, region(q.region))
-    if (!t) throw new HttpError(404, 'no-match', 'no other version of this exact song was found'); cc(reply, 600); return { track: t }
+    const r = await catalog.audio.resolve({ title: text(q.title, 'title', 1, 150), artist: text(q.artist, 'artist', 1, 200), album: typeof q.album === 'string' ? q.album.slice(0, 150) : undefined, duration: Number(q.duration) || 0, language: typeof q.language === 'string' ? q.language.slice(0, 30) : undefined }, region(q.region), q.embed === '1')
+    if (r.full?.expiresAt) reply.header('cache-control', 'no-store'); else cc(reply, 300)   // a signed link that expires in seconds must never be cached
+    return r
+  })
+  /** Other embeddable YouTube uploads of the exact recording, ranked once so the client can recover without repeated searches. */
+  app.get('/v1/alternatives', search, async (req, reply) => {
+    const q = req.query as Record<string, unknown>
+    const tracks = await catalog.alternatives({ title: text(q.title, 'title'), artist: text(q.artist, 'artist'), duration: Number(q.duration) || 0, exclude: list(q.exclude) ?? [] }, region(q.region), int(q.limit, 5, 1, 8))
+    if (!tracks.length) throw new HttpError(404, 'no-match', 'no other embeddable version of this exact recording was found'); cc(reply, 600); return { tracks }
   })
   return app
 }

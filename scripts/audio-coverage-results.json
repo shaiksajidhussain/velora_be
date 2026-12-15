@@ -1,0 +1,146 @@
+{
+ "songs": 20,
+ "fullLength": 2,
+ "previewOnly": 17,
+ "none": 1,
+ "perSource": {
+  "audius": {
+   "matched": 2,
+   "tried": 20
+  },
+  "internetarchive": {
+   "matched": 0,
+   "tried": 20
+  },
+  "deezer": {
+   "matched": 0,
+   "tried": 18
+  },
+  "itunes": {
+   "matched": 17,
+   "tried": 18
+  }
+ },
+ "rows": [
+  {
+   "song": "Hai Re (Telugu) — Anirudh Ravichander, Thaman S, Kalyan Chakravarthy",
+   "dur": 206,
+   "full": null,
+   "preview": "Apple (30 s preview): Hai Re (From \"Itllu Arjuna\") — S.S. Thaman, Anirudh Ravichander & Kalyan Chakravarthy (205s)"
+  },
+  {
+   "song": "Hai Re (Telugu) — Anirudh Ravichander, Thaman S, Kalyan Chakravarthy",
+   "dur": 206,
+   "full": null,
+   "preview": "Apple (30 s preview): Hai Re (From \"Itllu Arjuna\") — S.S. Thaman, Anirudh Ravichander & Kalyan Chakravarthy (205s)"
+  },
+  {
+   "song": "Chinni Chinni — Mohit Chauhan, Thaman S, Kalyan Chakravarthy",
+   "dur": 251,
+   "full": null,
+   "preview": "Apple (30 s preview): Chinni Chinni (From \"Itllu Arjuna\") — S.S. Thaman, Mohit Chauhan & Kalyan Chakravarthy (250s)"
+  },
+  {
+   "song": "Yellow Chunni — Vishal Mishra, Thaman S",
+   "dur": 212,
+   "full": null,
+   "preview": "Apple (30 s preview): Yellow Chunni (From \"Itllu Arjuna\") — S.S. Thaman, Vishal Mishra & Sreejo (211s)"
+  },
+  {
+   "song": "Buttabomma (feat. Allu Arjun & Pooja Hegde) — Armaan Malik",
+   "dur": 199,
+   "full": null,
+   "preview": "Apple (30 s preview): Buttabomma — Armaan Malik (199s)"
+  },
+  {
+   "song": "Naatu Naatu — Rahul Sipligunj, Kaala Bhairava",
+   "dur": 215,
+   "full": "Audius: Naatu Naatu (From  Rrr ) - Rahul Sipligunj, Kaala Bhairava, — Zayid🤞🏻",
+   "preview": null
+  },
+  {
+   "song": "Srivalli — Javed Ali",
+   "dur": 225,
+   "full": null,
+   "preview": "Apple (30 s preview): Srivalli (From \"Pushpa the Rise Part - 01\") — Javed Ali & Devi Sri Prasad (224s)"
+  },
+  {
+   "song": "Vaathi Coming (From \"Master\") — Anirudh Ravichander, Gana Balachandar",
+   "dur": 229,
+   "full": null,
+   "preview": "Apple (30 s preview): Vaathi Coming (From \"Master\") — Anirudh Ravichander & Gana Balachandar (228s)"
+  },
+  {
+   "song": "Kanmani Anbodu Kadhalan — Kamalhassan, S Janaki",
+   "dur": 328,
+   "full": null,
+   "preview": null
+  },
+  {
+   "song": "Arabic Kuthu - Halamithi Habibo (From \"Beast\") — Anirudh Ravichander, Jonita Gandhi",
+   "dur": 280,
+   "full": null,
+   "preview": "Apple (30 s preview): Arabic Kuthu (From \"Beast\") — Anirudh Ravichander & Jonita Gandhi (280s)"
+  },
+  {
+   "song": "Tum Hi Ho — Arijit Singh",
+   "dur": 262,
+   "full": null,
+   "preview": "Apple (30 s preview): Tum Hi Ho — Mithoon & Arijit Singh (262s)"
+  },
+  {
+   "song": "Kesariya (From \"Brahmastra\") — Arijit Singh",
+   "dur": 269,
+   "full": null,
+   "preview": "Apple (30 s preview): Kesariya (From \"Brahmastra\") — Pritam, Arijit Singh & Amitabh Bhattacharya (268s)"
+  },
+  {
+   "song": "Apna Bana Le (From \"Bhediya\") — Arijit Singh, Sachin-Jigar",
+   "dur": 262,
+   "full": "Audius: Apna Bana Le - Arijit Singh, Sachin-Jigar — Tanmay",
+   "preview": null
+  },
+  {
+   "song": "Chaleya — Arijit Singh, Shilpa Rao",
+   "dur": 201,
+   "full": null,
+   "preview": "Apple (30 s preview): Chaleya (From \"Jawan\") — Anirudh Ravichander, Arijit Singh, Shilpa Rao & Kumaar (200s)"
+  },
+  {
+   "song": "Shape of You — Ed Sheeran",
+   "dur": 234,
+   "full": null,
+   "preview": "Apple (30 s preview): Shape of You — Ed Sheeran (234s)"
+  },
+  {
+   "song": "Blinding Lights — The Weeknd",
+   "dur": 202,
+   "full": null,
+   "preview": "Apple (30 s preview): Blinding Lights — The Weeknd (200s)"
+  },
+  {
+   "song": "Levitating — Dua Lipa",
+   "dur": 204,
+   "full": null,
+   "preview": "Apple (30 s preview): Levitating — Dua Lipa (204s)"
+  },
+  {
+   "song": "Flowers — Miley Cyrus",
+   "dur": 201,
+   "full": null,
+   "preview": "Apple (30 s preview): Flowers — Miley Cyrus (201s)"
+  },
+  {
+   "song": "Believer — Imagine Dragons",
+   "dur": 205,
+   "full": null,
+   "preview": "Apple (30 s preview): Believer — Imagine Dragons (204s)"
+  },
+  {
+   "song": "Calm Down — Rema, Selena Gomez",
+   "dur": 240,
+   "full": null,
+   "preview": "Apple (30 s preview): Calm Down — Rema & Selena Gomez (239s)"
+  }
+ ]
+}

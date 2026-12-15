@@ -1,7 +1,7 @@
 import type { Config } from '../config.js'
 import type { Provider, Track } from '../types.js'
 import { HttpError, NotConfigured, PlaybackUnavailable, QuotaError } from '../errors.js'
-import { pickAlternative } from '../match.js'
+import { judgeRecording } from '../match.js'
 import { Cache } from '../cache.js'
 
 const SEARCH_LIMIT = 100, UNIT_LIMIT = 10_000, SAFETY = 5
@@ -15,7 +15,8 @@ const regionOk = (v: any, region: string) => { const r = v.contentDetails?.regio
  * YouTube through the official Data API v3 only. It supplies metadata and tells us whether a video may be embedded; the only way to
  * hear it is YouTube's own visible player (`embed`), which the web app renders. The key stays here and is never sent to a client.
  */
-export function youtube(cfg: Config): Provider & { quota: () => object; alternative: (s: { title: string; artist: string; duration: number; exclude: string }, region: string) => Promise<Track | null> } {
+type AlternativeQuery = { title: string; artist: string; duration: number; exclude: string[] }
+export function youtube(cfg: Config): Provider & { quota: () => object; alternatives: (s: AlternativeQuery, region: string, limit?: number) => Promise<Track[]> } {
   const ledger = { day: pacificDay(), search: 0, units: 0, blocked: '' }
   const roll = () => { const d = pacificDay(); if (d !== ledger.day) { ledger.day = d; ledger.search = 0; ledger.units = 0; ledger.blocked = '' } }
   const cache = new Cache(500)
@@ -66,10 +67,11 @@ export function youtube(cfg: Config): Provider & { quota: () => object; alternat
         return { kind: 'embed' as const, provider: 'youtube', videoId: ref, fullLength: true as const, note: 'Plays in YouTube\'s own visible player only: video must stay on screen, no background playback.' }
       }),
     },
-    alternative: async (s, region) => {
+    alternatives: async (s, region, limit = 5) => {
       const items = await search(`${s.title} ${s.artist.split(',')[0]}`.slice(0, 100), region)
-      const m = pickAlternative({ title: s.title, artist: s.artist, duration: s.duration }, items.map((t) => ({ id: t.ref, title: t.title, artist: t.artist, art: t.art, duration: t.duration })), s.exclude)
-      return m ? items.find((t) => t.ref === m.id) ?? null : null
+      const skip = new Set(s.exclude)
+      return items.map((t) => ({ t, v: judgeRecording(s, { id: t.ref, title: t.title + (t.album ? ` (${t.album})` : ''), artist: t.artist, duration: t.duration }) }))
+        .filter((x) => !skip.has(x.t.ref) && x.v.ok).sort((a, b) => b.v.score - a.v.score).slice(0, limit).map((x) => x.t)
     },
   }
 }

@@ -1,0 +1,341 @@
+{
+ "rows": [
+  {
+   "q": "Itlu Arjuna",
+   "top1": true,
+   "top3": true,
+   "ok": 5,
+   "fail": 0,
+   "latency": {
+    "min": 468,
+    "median": 536,
+    "max": 868
+   },
+   "top": [
+    "Hai Re (Telugu) — Anirudh Ravichander, Thaman S, Kalyan Chakravarthy [Itllu Arjuna (Telugu)] 206s",
+    "Soul Of Arjun (Hai Re Reprise) — Thaman S, Kalyan Chakravarthy [Itllu Arjuna (Telugu)] 261s",
+    "Chinni Chinni — Mohit Chauhan, Thaman S, Kalyan Chakravarthy [Itllu Arjuna (Telugu)] 251s"
+   ],
+   "embedCheck": [
+    "embed-ok",
+    "embed-ok",
+    "embed-ok"
+   ]
+  },
+  {
+   "q": "Hai Re",
+   "top1": true,
+   "top3": true,
+   "ok": 5,
+   "fail": 0,
+   "latency": {
+    "min": 425,
+    "median": 545,
+    "max": 711
+   },
+   "top": [
+    "Hai Re (Telugu) — Anirudh Ravichander, Thaman S, Kalyan Chakravarthy [Itllu Arjuna (Telugu)] 206s",
+    "Soul Of Arjun (Hai Re Reprise) — Thaman S, Kalyan Chakravarthy [Itllu Arjuna (Telugu)] 261s",
+    "Hai Re Hai Re — Hema Sardesai, KK [Khushi (Original Motion Picture Soundtrack)] 382s"
+   ],
+   "embedCheck": [
+    "embed-ok",
+    "embed-ok",
+    "embed-ok"
+   ]
+  },
+  {
+   "q": "Hai Re Itlu Arjuna",
+   "top1": true,
+   "top3": true,
+   "ok": 5,
+   "fail": 0,
+   "latency": {
+    "min": 368,
+    "median": 437,
+    "max": 538
+   },
+   "top": [
+    "Hai Re (Telugu) — Anirudh Ravichander, Thaman S, Kalyan Chakravarthy [Itllu Arjuna (Telugu)] 206s",
+    "Soul Of Arjun (Hai Re Reprise) — Thaman S, Kalyan Chakravarthy [Itllu Arjuna (Telugu)] 261s",
+    "Raamma Raamma — Thaman S, D Dheeraj, Harsha Darivemula, Kumara Vagdevi [Hrudayam Murali (Original Motion Picture Soundtrack)] 263s"
+   ],
+   "embedCheck": [
+    "embed-ok",
+    "embed-ok",
+    "embed-ok"
+   ]
+  },
+  {
+   "q": "Chinni Chinni",
+   "top1": true,
+   "top3": true,
+   "ok": 5,
+   "fail": 0,
+   "latency": {
+    "min": 402,
+    "median": 522,
+    "max": 637
+   },
+   "top": [
+    "Chinni Chinni — Mohit Chauhan, Thaman S, Kalyan Chakravarthy [Itllu Arjuna (Telugu)] 251s",
+    "Chinni Chinni (feat. Ajay Ghosh & Chandini Chowdary) — Sooraj Santhosh [Music Shop Murthy] 163s",
+    "Chinni Chinni — M. G. Sreekumar [Kannadi Kadavathu (Original Motion Picture Soundtrack)] 288s"
+   ],
+   "embedCheck": [
+    "embed-ok",
+    "embed-ok",
+    "embed-ok"
+   ]
+  },
+  {
+   "q": "Yellow Chunni",
+   "top1": true,
+   "top3": true,
+   "ok": 5,
+   "fail": 0,
+   "latency": {
+    "min": 437,
+    "median": 449,
+    "max": 542
+   },
+   "top": [
+    "Yellow Chunni — Vishal Mishra, Thaman S [Itllu Arjuna (Telugu)] 212s",
+    "Perfume (feat. Sargi Maan) — Cheema Y, Gur Sidhu [Area 51] 137s",
+    "Chinni Chinni — Mohit Chauhan, Thaman S, Kalyan Chakravarthy [Itllu Arjuna (Telugu)] 251s"
+   ],
+   "embedCheck": [
+    "embed-ok",
+    "embed-ok",
+    "embed-ok"
+   ]
+  },
+  {
+   "q": "Chinni Chinni Itlu Arjuna",
+   "top1": true,
+   "top3": true,
+   "ok": 5,
+   "fail": 0,
+   "latency": {
+    "min": 421,
+    "median": 474,
+    "max": 599
+   },
+   "top": [
+    "Chinni Chinni — Mohit Chauhan, Thaman S, Kalyan Chakravarthy [Itllu Arjuna (Telugu)] 251s",
+    "Needhele (From \"Chinna\") — Santhosh Narayanan, Anurag Kulkarni, Dhvani Kailas [Needhele (From \"Chinna\")] 215s",
+    "Nuvvunte Chaley — Anirudh Ravichander [Andhra King Taluka - Telugu] 241s"
+   ],
+   "embedCheck": [
+    "embed-ok",
+    "embed-ok",
+    "embed-ok"
+   ]
+  },
+  {
+   "q": "Yellow Chunni Itlu Arjuna",
+   "top1": true,
+   "top3": true,
+   "ok": 5,
+   "fail": 0,
+   "latency": {
+    "min": 388,
+    "median": 430,
+    "max": 448
+   },
+   "top": [
+    "Yellow Chunni — Vishal Mishra, Thaman S [Itllu Arjuna (Telugu)] 212s",
+    "Hai Re (Telugu) — Anirudh Ravichander, Thaman S, Kalyan Chakravarthy [Itllu Arjuna (Telugu)] 206s",
+    "The Poppy Playtime Song (Huggy Wuggy!) — Lankybox [The Poppy Playtime Song (Huggy Wuggy!)] 181s"
+   ],
+   "embedCheck": [
+    "embed-ok",
+    "embed-ok",
+    "embed-ok"
+   ]
+  },
+  {
+   "label": "Telugu",
+   "status": 200,
+   "ms": 648,
+   "shelf": "Trending Telugu songs",
+   "count": 15,
+   "withArt": 15,
+   "withDuration": 15,
+   "embedOkTop5": "5/5",
+   "sample": [
+    "Basinga Balaalu — Srinidhi Narella, Swamy Naresh & Kalyan Keys",
+    "Veera Veera — Ritesh G Rao, Sai Abhyankkar & Kasarla Shyam",
+    "Mallepoola Pallaki — Dappu Srinu",
+    "Yeshanagula — Singer Prabha, Jangi Reddy, Anirudh Ravichander & Kasarla Shyam",
+    "Alaakaa Loova — Sai Abhyankkar, Ram Miriyala & Arun Kaundinya",
+    "Yeshanagula — Singer Prabha & Jangi Reddy"
+   ]
+  },
+  {
+   "label": "Tamil",
+   "status": 200,
+   "ms": 419,
+   "shelf": "Trending Tamil songs",
+   "count": 15,
+   "withArt": 15,
+   "withDuration": 15,
+   "embedOkTop5": "5/5",
+   "sample": [
+    "Veezha Veera — Tippu & Sai Abhyankkar",
+    "Aeroplane — Paal Dabba",
+    "Alaakaa Loova — Sai Abhyankkar, Kumaar & Romy",
+    "Aasa Aththaan — Shivani Panneerselvam, G. V. Prakash Kumar & Yugabharathi",
+    "Aeroplane — Gana Bala, Sushin Shyam & Rajpriyan",
+    "Radhimaa — Sai Abhyankkar, Nargis Teji, Asma Teji & Sai Smriti"
+   ]
+  },
+  {
+   "label": "Hindi",
+   "status": 200,
+   "ms": 362,
+   "shelf": "Trending Hindi songs",
+   "count": 15,
+   "withArt": 15,
+   "withDuration": 15,
+   "embedOkTop5": "5/5",
+   "sample": [
+    "Dilruba Dilnasheen — Rito Riba",
+    "Casa Tupka Anthemo (feat. Priyanshi Srivastava) — Yo Yo Honey Singh",
+    "Ji Ji Re Ji (From \"Eetha\") — Shreya Ghoshal & Ajay Gogavale",
+    "Tu Mil Jaaye — Arijit Singh, Madhubanti Bagchi, Sachin-Jigar & Kumaar",
+    "Shararat — Madhubanti Bagchi, Jasmine Sandlas & Shashwat Sachdev",
+    "Mirch Masala — Shreya Ghoshal, Madhura Datar, Ajay Gogavale & Amitabh Bhattacharya"
+   ]
+  },
+  {
+   "label": "International (US)",
+   "status": 200,
+   "ms": 1023,
+   "shelf": "Trending on YouTube Music (experimental)",
+   "count": 15,
+   "withArt": 15,
+   "withDuration": 15,
+   "embedOkTop5": "5/5",
+   "sample": [
+    "Filoso (En Vivo) — Kane Rodriguez",
+    "I Knew It, I Knew You/ Our Song (Live) — Taylor Swift",
+    "Mama, I’m Coming Home (Live) — Ozzy Osbourne",
+    "Alma Enamorada (En Vivo) — Chalino Sánchez",
+    "Wu-Tang Clan FULL Thanksgiving Halftime Show — NFL",
+    "Riverside — America"
+   ]
+  },
+  {
+   "label": "India region chart",
+   "status": 200,
+   "ms": 307,
+   "shelf": "Trending on YouTube Music (experimental)",
+   "count": 15,
+   "withArt": 15,
+   "withDuration": 15,
+   "embedOkTop5": "5/5",
+   "sample": [
+    "Jawani Pa — Pramod Premi Yadav",
+    "गवानावा ना जाईब रे — Shilpi Raj",
+    "60 Lakh — Masoom Sharma, Swara Verma & DK Sharma Buwana",
+    "Alaakaa Loova — Sai Abhyankkar, Kumaar & Romy",
+    "कृपा तुम्हारी मैं क्या बताऊँ, मेरे तो शब्दों में दम नहीं है — Anju Kataria",
+    "Vailiyaan de Sardaar (From \"Avengers: Doomsday\"/Hindi Single Version/Shashwat Sachdev) (feat. Jasmine Sandlas, Token & Ellisar) — Shashwat Sachdev"
+   ]
+  },
+  {
+   "label": "Korean",
+   "status": 200,
+   "ms": 1039,
+   "shelf": "Trending Korean songs",
+   "count": 15,
+   "withArt": 15,
+   "withDuration": 0,
+   "embedOkTop5": "5/5",
+   "sample": [
+    "ANTIFRAGILE — LE SSERAFIM",
+    "AS IF IT’S YOUR LAST -KR ver.- — BLACKPINK",
+    "BOOMBAYAH (KR Ver.) — BLACKPINK",
+    "DNA - Live — BTS",
+    "CASE 143 — Stray Kids",
+    "BBoom BBoom(뿜뿜) inst — MOMOLAND"
+   ]
+  }
+ ],
+ "checks": {
+  "suggestions": [
+   "hai re",
+   "hai re doctorni song",
+   "hai re hai re",
+   "hai re mere dadiya rabba",
+   "choli ke peeche kya hai remix",
+   "kya mujhe pyaar hai remix",
+   "Bombay Tu Hi Re x ATTLAS (Bollywood Mashup)",
+   "Ke$ha - Tik Tok (ALAMO Re-Edit)"
+  ],
+  "collections": {
+   "albums": [
+    "Itllu Arjuna (Telugu)",
+    "Jana Nayagan - Tamil",
+    "The Paradise Theme OST (From \"The Paradise\")"
+   ],
+   "artists": [
+    "Anirudh Ravichander",
+    "A. R. Rahman",
+    "Yo Yo Honey Singh"
+   ],
+   "playlists": [
+    "Itlu Arjun",
+    "Itllu Arjuna Telugu All Songs",
+    "Itllu Arjuna Full Movie in Telugu HD"
+   ]
+  },
+  "album": {
+   "title": "Itllu Arjuna (Telugu)",
+   "artist": "Various Artists",
+   "year": 2026,
+   "tracks": [
+    "Hai Re (Telugu)",
+    "Chinni Chinni",
+    "Yellow Chunni",
+    "Ranavihaara",
+    "Kotha Poradu",
+    "Drive It",
+    "Soul Of Arjun (Hai Re Reprise)"
+   ],
+   "art": true
+  },
+  "artist": {
+   "name": "Anirudh Ravichander",
+   "topSongs": 5,
+   "albums": 10,
+   "art": true
+  },
+  "playlist": {
+   "title": "Itlu Arjun",
+   "tracks": 22
+  },
+  "track": "Hai Re (Telugu)",
+  "related": [
+   "Jailer 2 Theme — Anirudh Ravichander, M.S Krsna, Super Subu",
+   "To Orochi With Love (OG Universe) — Thaman S, Tatsuko Nori",
+   "Neno Butterfly (feat. Suriya & Mamitha Baiju) — G.V. Prakash Kumar, Sublahshini",
+   "Singari (From \"Dude (Telugu)\") — Ramajogayya Sastry",
+   "Idhazhin Oram (The Innocence of Love) — Anirudh Ravichander, Ajesh, Aishwarya R Dhanush",
+   "Ninnila — Armaan Malik, Thaman S",
+   "Oorum Blood Unplugged — Sai Abhyankkar, Paal Dabba",
+   "Kallolam (From \"Padi Padi Leche Manasu\") — Anurag Kulkarni, Vishal Chandrashekar"
+  ],
+  "home": [
+   "Trending on YouTube Music (experimental) (17 songs, 0 albums/playlists)",
+   "Trending on Audius (20 songs, 0 albums/playlists)",
+   "New albums & singles (0 songs, 24 albums/playlists)",
+   "New music videos (22 songs, 0 albums/playlists)",
+   "Song mixes (20 songs, 0 albums/playlists)",
+   "Cosy season🧣 (0 songs, 10 albums/playlists)",
+   "Picked for you (16 songs, 0 albums/playlists)"
+  ],
+  "lyrics": 58
+ }
+}
